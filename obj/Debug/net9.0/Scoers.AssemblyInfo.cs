@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Scoers")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bd44afa4e44500fc9c0290a14cbde519700cdef5")]
 [assembly: System.Reflection.AssemblyProductAttribute("Scoers")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Scoers")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
